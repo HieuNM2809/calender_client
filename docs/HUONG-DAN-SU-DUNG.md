@@ -162,7 +162,10 @@ Mỗi người chỉ thấy lịch của chính mình. Quản trị viên cũng 
 
 ## 12. Câu hỏi thường gặp
 
-**Quên mật khẩu?** Nhờ quản trị viên đặt lại. Nếu chính quản trị viên quên và không còn quản trị viên nào khác, xem mục "Khôi phục quyền quản trị" trong [DEPLOY.md](DEPLOY.md).
+**Quên mật khẩu?** Nhờ quản trị viên đặt lại. Nếu chính quản trị viên quên và không còn quản trị viên nào khác:
+
+- trên máy chủ: xem mục "Khôi phục quyền quản trị" trong [DEPLOY.md](DEPLOY.md);
+- khi chạy trên máy của bạn: mở PowerShell trong thư mục dự án và chạy `cargo run --release -- reset-password <tên đăng nhập> --admin`. Lệnh in ra mật khẩu mới, mở khóa tài khoản và cấp quyền quản trị.
 
 **Thấy thông báo "Không lưu được vào cơ sở dữ liệu".** Máy chủ đang tắt hoặc mất mạng. Ứng dụng tự thử lưu lại sau mỗi 10 giây. Đừng đóng trang cho tới khi thấy "Đã kết nối lại".
 

@@ -79,6 +79,8 @@ Dữ liệu nằm trong thư mục `data/`: `calendar.db` và ảnh Khoảnh kh�
 | [Kết nối Google Tasks và Notion](docs/TICH-HOP.md) | Tạo OAuth Client ID cho Google, tạo tích hợp Notion |
 | [Deploy lên server miễn phí](docs/DEPLOY.md) | Oracle Cloud / Google Cloud miễn phí, HTTPS, tên miền, sao lưu |
 | [Định dạng file blog](blog/README.md) | Cấu trúc file JSON mà lịch trình Claude ghi ra |
+| [Hướng dẫn phát triển](docs/PHAT-TRIEN.md) | Cấu trúc máy chủ Rust, database, thêm API, kiểm thử |
+| [Nhật ký thay đổi](CHANGELOG.md) | Các phiên bản và cách nâng cấp |
 
 ## Cấu hình
 

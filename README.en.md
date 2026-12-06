@@ -86,6 +86,8 @@ docker run -p 8080:8080 -v lich-data:/data lich
 | [Google Tasks and Notion](docs/TICH-HOP.md) | Creating a Google OAuth Client ID and a Notion integration; the Tech Blog scheduled task |
 | [Deploy to a free server](docs/DEPLOY.md) | Oracle Cloud / Google Cloud free tier, HTTPS, domain name, backups |
 | [Blog file format](blog/README.md) | JSON structure written by the Claude scheduled task |
+| [Developer guide](docs/PHAT-TRIEN.md) | Rust server layout, database, adding an API, tests |
+| [Changelog](CHANGELOG.md) | Versions and how to upgrade |
 
 ## Configuration
 
