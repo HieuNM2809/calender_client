@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A self-hosted calendar web app with a familiar week-view interface. It supports multiple user accounts, stores data in SQLite, connects to **Google Tasks** and **Notion**, has a **Tech Blog** written by AI every morning, and a **Moments** page for sharing photos with friends. The interface is in Vietnamese.
+A self-hosted calendar web app with a familiar week-view interface. The server is written in **Rust** (axum + SQLite); the UI is plain JavaScript. It supports multiple user accounts, stores data in SQLite, connects to **Google Tasks** and **Notion**, has a **Tech Blog** written by AI every morning, and a **Moments** page for sharing photos with friends. The interface is in Vietnamese.
 
 ## Demo video
 
@@ -17,6 +17,7 @@ Click the image to watch the [demo video (41 seconds)](docs/demo/demo.webm): cre
 The video is recorded automatically with Playwright by [scripts/record-demo.js](scripts/record-demo.js). To record it again after changing the UI:
 
 ```powershell
+cargo build --release
 npm i --no-save playwright
 npx playwright install chromium
 npm run demo:video
@@ -41,15 +42,32 @@ The script runs its own server with temporary data and does not touch your `data
 
 ## Run locally
 
-Requires **Node.js 22.5 or newer** (check with `node -v`) and Git. No other dependencies.
+Requires **Rust** (a recent stable release, installed with [rustup](https://rustup.rs)) and Git.
 
 ```powershell
 git clone https://github.com/HieuNM2809/calender_client.git
 cd calender_client
-npm start
+cargo run --release
 ```
 
-Open <http://localhost:5173>. On first run you will see the **Create administrator account** screen.
+The first build takes a few minutes while dependencies download and compile. Open <http://localhost:5173>. On first run you will see the **Create administrator account** screen.
+
+After building, the server is a single file: `target/release/lich` (`lich.exe` on Windows). Run it from the project folder so it finds `index.html`, or set `APP_DIR` to that folder.
+
+### Installing Rust on Windows
+
+SQLite is compiled into the server, so a C compiler is needed. Pick one:
+
+- **MSVC (rustup's default):** install [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with *Desktop development with C++*, then run `rustup-init.exe`.
+- **GNU, no Visual Studio:** install Rust with `rustup-init.exe --default-host x86_64-pc-windows-gnu`, download [WinLibs MinGW-w64](https://winlibs.com) (UCRT, x86_64), extract it and add its `mingw64\bin` folder to `PATH`.
+
+On a company network that blocks certificate revocation checks (`CRYPT_E_NO_REVOCATION_CHECK` when `cargo` downloads crates), set `CARGO_HTTP_CHECK_REVOKE=false` for that download.
+
+### Tests
+
+```powershell
+cargo test
+```
 
 Data lives in the `data/` folder: `calendar.db` plus Moments photos in `data/moments/`. To back up, copy the whole `data` folder.
 
@@ -71,7 +89,7 @@ docker run -p 8080:8080 -v lich-data:/data lich
 
 ## Configuration
 
-Set environment variables, or create a `.env` file next to `serve.js` (see [.env.example](.env.example)):
+Set environment variables, or create a `.env` file in the project folder (see [.env.example](.env.example)):
 
 | Variable | Default | Meaning |
 |---|---|---|
@@ -82,14 +100,17 @@ Set environment variables, or create a `.env` file next to `serve.js` (see [.env
 | `COOKIE_SECURE` | off | Set to `1` when served over https |
 | `GOOGLE_CLIENT_ID` | empty | Enables Google Tasks |
 | `BLOG_DIR` | `./blog` | Folder containing blog issues `YYYY-MM-DD.json` |
+| `APP_DIR` | auto-detected | Folder containing `index.html` and the other web files |
 
-Forgot the admin password? Run `node serve.js reset-password <username>` on the server; it prints a new random password.
+Forgot the admin password? Run `lich reset-password <username> --admin` (or `cargo run --release -- reset-password <username> --admin`) on the server; it prints a new random password.
 
 ## Source layout
 
 | File | Role |
 |---|---|
-| `serve.js` | Node server: static files, auth API, data API, Notion proxy, SQLite |
+| `src/main.rs` | Rust server: static files, auth API, data API, Notion proxy, blog, Moments, SQLite |
+| `src/tests.rs` | API tests (`cargo test`) |
+| `Cargo.toml` | Rust dependencies of the server |
 | `index.html` | Page shell |
 | `app.js` | The calendar UI: views, drag and drop, recurring events, editor, settings, .ics |
 | `account.js` | Login screen, account and user management, app startup |

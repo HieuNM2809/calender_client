@@ -5,3 +5,5 @@ data
 .playwright-mcp
 screenshots
 docs
+target
+node_modules

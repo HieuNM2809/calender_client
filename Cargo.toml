@@ -1,0 +1,38 @@
+[package]
+name = "lich"
+version = "1.0.0"
+edition = "2021"
+description = "Máy chủ của ứng dụng Lịch: tài khoản, SQLite, API, Notion, blog, Khoảnh khắc"
+publish = false
+
+[dependencies]
+axum = "0.8"
+base64 = "0.22"
+dotenvy = "0.15"
+percent-encoding = "2"
+rand = "0.8"
+regex = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+scrypt = { version = "0.11", default-features = false }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+socket2 = "0.5"
+subtle = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal", "time"] }
+url = "2"
+
+# Windows: TLS through the Windows certificate store (works behind company proxies).
+[target.'cfg(windows)'.dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "default-tls"] }
+
+# Linux/macOS (servers, Docker): TLS with rustls.
+[target.'cfg(not(windows))'.dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+
+[profile.release]
+strip = true
+lto = "thin"
+
+# Password hashing is slow without optimizations; keep it fast in debug builds too.
+[profile.dev.package."*"]
+opt-level = 3

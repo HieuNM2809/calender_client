@@ -55,12 +55,20 @@ Google Tasks và cookie đăng nhập an toàn đều cần **https**, mà https
 
 Đã có tên miền riêng thì tạo bản ghi `A` trỏ về IP máy ảo.
 
-## Bước 3. Cài Node.js 22
+## Bước 3. Cài Rust và công cụ build
 
 ```bash
-curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
-sudo apt-get install -y nodejs sqlite3
-node -v   # cần >= v22.5
+sudo apt-get update && sudo apt-get install -y build-essential sqlite3 git curl
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+source "$HOME/.cargo/env"
+cargo --version
+```
+
+Máy chỉ có 1 GB RAM (Google Cloud e2-micro) dễ hết bộ nhớ khi biên dịch. Tạo thêm 2 GB swap trước khi build:
+
+```bash
+sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 ```
 
 ## Bước 4. Đưa mã nguồn lên máy
@@ -82,6 +90,14 @@ Rồi trên máy ảo:
 ```bash
 sudo mv /tmp/lich /opt/lich
 sudo rm -rf /opt/lich/data      # không mang dữ liệu thử trên máy bạn lên
+```
+
+Build máy chủ và cài vào `/usr/local/bin`:
+
+```bash
+sudo chown -R $USER /opt/lich
+cd /opt/lich && cargo build --release
+sudo install -m 755 target/release/lich /usr/local/bin/lich
 ```
 
 Tạo người dùng hệ thống riêng để chạy ứng dụng, và thư mục dữ liệu:
@@ -119,7 +135,7 @@ After=network.target
 [Service]
 User=lich
 WorkingDirectory=/opt/lich
-ExecStart=/usr/bin/node serve.js
+ExecStart=/usr/local/bin/lich
 Restart=always
 RestartSec=3
 
@@ -188,7 +204,10 @@ sudo systemctl start lich
 ## Cập nhật phiên bản mới
 
 ```bash
-cd /opt/lich && sudo -u lich git pull      # hoặc chép file mới đè lên
+cd /opt/lich && sudo git pull      # hoặc chép file mới đè lên
+sudo chown -R $USER /opt/lich && cargo build --release
+sudo install -m 755 target/release/lich /usr/local/bin/lich
+sudo chown -R lich:lich /opt/lich
 sudo systemctl restart lich
 ```
 
@@ -205,7 +224,7 @@ Dữ liệu nằm ở `/var/lib/lich`, không bị ảnh hưởng khi cập nh�
 Nếu quên mật khẩu quản trị viên, chạy lệnh này trên máy chủ:
 
 ```bash
-cd /opt/lich && sudo -u lich node serve.js reset-password <tên đăng nhập> --admin
+cd /opt/lich && sudo -u lich lich reset-password <tên đăng nhập> --admin
 ```
 
 Lệnh in ra mật khẩu mới, mở khóa tài khoản và (với `--admin`) cấp quyền quản trị.
@@ -228,7 +247,7 @@ Hợp để dùng thử hoặc trình diễn nhanh. Máy phải bật thì ngư�
    winget install --id Cloudflare.cloudflared
    ```
 
-2. Tạo file `.env` cạnh `serve.js`:
+2. Tạo file `.env` trong thư mục dự án:
 
    ```
    TRUST_PROXY=1
@@ -238,7 +257,7 @@ Hợp để dùng thử hoặc trình diễn nhanh. Máy phải bật thì ngư�
 3. Chạy ứng dụng:
 
    ```powershell
-   node serve.js
+   cargo run --release
    ```
 
 4. Mở một cửa sổ PowerShell khác và chạy:
@@ -266,6 +285,8 @@ docker run -d --name lich --restart unless-stopped \
 ```
 
 Sau đó cho Caddy trỏ `reverse_proxy 127.0.0.1:8080`. Dữ liệu nằm trong volume `lich-data`.
+
+Image được build nhiều bước: bước đầu biên dịch máy chủ Rust, image cuối chỉ chứa file `lich` và các file giao diện (khoảng 130 MB). Không cần cài Rust trên máy chủ khi dùng Docker. Nếu build lỗi chứng chỉ SSL khi tải thư viện (thường gặp sau proxy công ty), hãy build ở mạng khác hoặc trên chính máy chủ.
 
 ## Kiểm tra sau khi deploy
 

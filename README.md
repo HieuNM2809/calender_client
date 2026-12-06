@@ -2,7 +2,7 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Ứng dụng lịch chạy trên trình duyệt, tự host trên máy chủ của bạn. Giao diện theo kiểu lịch tuần quen thuộc, có tài khoản cho nhiều người dùng, lưu dữ liệu bằng SQLite, kết nối được với **Google Tasks** và **Notion**, có **Blog công nghệ** do AI viết mỗi sáng và trang **Khoảnh khắc** để chia sẻ ảnh với bạn bè.
+Ứng dụng lịch chạy trên trình duyệt, tự host trên máy chủ của bạn. Máy chủ viết bằng **Rust** (axum + SQLite), giao diện bằng JavaScript thuần. Giao diện theo kiểu lịch tuần quen thuộc, có tài khoản cho nhiều người dùng, lưu dữ liệu bằng SQLite, kết nối được với **Google Tasks** và **Notion**, có **Blog công nghệ** do AI viết mỗi sáng và trang **Khoảnh khắc** để chia sẻ ảnh với bạn bè.
 
 ## Video demo
 
@@ -17,6 +17,7 @@ Bấm vào ảnh để xem [video demo (41 giây)](docs/demo/demo.webm): tạo t
 Video được quay tự động bằng Playwright từ [scripts/record-demo.js](scripts/record-demo.js). Muốn quay lại sau khi sửa giao diện:
 
 ```powershell
+cargo build --release
 npm i --no-save playwright
 npx playwright install chromium
 npm run demo:video
@@ -41,15 +42,32 @@ Script chạy một server riêng với dữ liệu tạm, không đụng tới 
 
 ## Chạy thử trên máy
 
-Cần **Node.js 22.5 trở lên** (kiểm tra bằng `node -v`) và Git. Không cần cài thêm thư viện nào.
+Cần **Rust** (bản stable mới, cài qua [rustup](https://rustup.rs)) và Git.
 
 ```powershell
 git clone https://github.com/HieuNM2809/calender_client.git
 cd calender_client
-npm start
+cargo run --release
 ```
 
-Mở <http://localhost:5173>. Lần đầu sẽ hiện màn hình **Tạo tài khoản quản trị**.
+Lần build đầu mất vài phút vì phải tải và biên dịch thư viện. Mở <http://localhost:5173>. Lần đầu sẽ hiện màn hình **Tạo tài khoản quản trị**.
+
+Sau khi build, máy chủ là một file duy nhất: `target/release/lich` (Windows: `lich.exe`). Chạy file này từ thư mục dự án để nó tìm thấy `index.html`, hoặc đặt `APP_DIR` trỏ tới thư mục đó.
+
+### Cài Rust trên Windows
+
+SQLite được biên dịch kèm vào máy chủ, nên cần một trình biên dịch C. Chọn một trong hai cách:
+
+- **MSVC (mặc định của rustup):** cài [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/), chọn *Desktop development with C++*, rồi chạy `rustup-init.exe`.
+- **GNU, không cần Visual Studio:** cài Rust với `rustup-init.exe --default-host x86_64-pc-windows-gnu`, tải [WinLibs MinGW-w64](https://winlibs.com) (bản UCRT, x86_64), giải nén và thêm thư mục `mingw64\bin` vào `PATH`.
+
+Mạng công ty chặn kiểm tra thu hồi chứng chỉ (lỗi `CRYPT_E_NO_REVOCATION_CHECK` khi `cargo` tải thư viện)? Đặt `CARGO_HTTP_CHECK_REVOKE=false` cho lần tải đó.
+
+### Kiểm thử
+
+```powershell
+cargo test
+```
 
 Dữ liệu nằm trong thư mục `data/`: `calendar.db` và ảnh Khoảnh khắc trong `data/moments/`. Muốn sao lưu thì chép cả thư mục `data`.
 
@@ -64,7 +82,7 @@ Dữ liệu nằm trong thư mục `data/`: `calendar.db` và ảnh Khoảnh kh�
 
 ## Cấu hình
 
-Đặt biến môi trường, hoặc tạo file `.env` cạnh `serve.js` (xem [.env.example](.env.example)):
+Đặt biến môi trường, hoặc tạo file `.env` trong thư mục dự án (xem [.env.example](.env.example)):
 
 | Biến | Mặc định | Ý nghĩa |
 |---|---|---|
@@ -75,12 +93,17 @@ Dữ liệu nằm trong thư mục `data/`: `calendar.db` và ảnh Khoảnh kh�
 | `COOKIE_SECURE` | tắt | Đặt `1` khi chạy qua https |
 | `GOOGLE_CLIENT_ID` | trống | Bật Google Tasks |
 | `BLOG_DIR` | `./blog` | Thư mục chứa các số blog `YYYY-MM-DD.json` |
+| `APP_DIR` | tự tìm | Thư mục chứa `index.html` và các file giao diện |
+
+Quên mật khẩu quản trị? Chạy `lich reset-password <tên đăng nhập> --admin` (hoặc `cargo run --release -- reset-password <tên đăng nhập> --admin`) trên máy chủ; lệnh in ra mật khẩu mới.
 
 ## Cấu trúc mã nguồn
 
 | File | Vai trò |
 |---|---|
-| `serve.js` | Máy chủ Node: trả file tĩnh, API tài khoản, API dữ liệu, proxy Notion, SQLite |
+| `src/main.rs` | Máy chủ Rust: trả file tĩnh, API tài khoản, API dữ liệu, proxy Notion, blog, Khoảnh khắc, SQLite |
+| `src/tests.rs` | Kiểm thử API (`cargo test`) |
+| `Cargo.toml` | Thư viện Rust dùng cho máy chủ |
 | `index.html` | Khung trang |
 | `app.js` | Toàn bộ giao diện lịch: các chế độ xem, kéo thả, sự kiện lặp lại, trình sửa, cài đặt, .ics |
 | `account.js` | Màn hình đăng nhập, quản lý tài khoản, quản lý người dùng, khởi động ứng dụng |

@@ -35,7 +35,7 @@ Quản trị viên chỉ cần tạo **OAuth Client ID** một lần.
 
 ### Bước 4. Khai báo cho server
 
-Thêm vào file `.env` cạnh `serve.js`:
+Thêm vào file `.env` trong thư mục dự án:
 
 ```
 GOOGLE_CLIENT_ID=1234567890-abcdefg.apps.googleusercontent.com

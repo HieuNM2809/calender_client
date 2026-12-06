@@ -1,5 +1,6 @@
 // Quay video demo ứng dụng bằng Playwright.
 // Cài một lần:  npm i --no-save playwright && npx playwright install chromium
+// Cần:          cargo build --release  (máy chủ Rust)
 // Chạy:         npm run demo:video   (video ra ở docs/demo/demo.webm)
 // Dữ liệu demo nằm trong thư mục tạm, không đụng tới data/ của bạn.
 const path = require('path');
@@ -16,7 +17,10 @@ const out = path.resolve(process.argv[2] || path.join(proj, 'docs', 'demo'));
 const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'lich-demo-'));
 fs.mkdirSync(out, { recursive: true });
 const PORT = process.env.DEMO_PORT || '5199', B = `http://localhost:${PORT}`;
-const srv = spawn(process.execPath, ['--experimental-sqlite', '--no-warnings', 'serve.js'], { cwd: proj, env: { ...process.env, DATA_DIR: dataDir, PORT, BLOG_DIR: path.join(proj, 'blog') }, stdio: 'ignore' });
+// The Rust server binary (build it first with: cargo build --release)
+const bin = path.join(proj, 'target', 'release', process.platform === 'win32' ? 'lich.exe' : 'lich');
+if (!fs.existsSync(bin)) { console.error('Chưa có máy chủ. Chạy trước: cargo build --release'); process.exit(1); }
+const srv = spawn(bin, [], { cwd: proj, env: { ...process.env, DATA_DIR: dataDir, PORT, BLOG_DIR: path.join(proj, 'blog') }, stdio: 'ignore' });
 const pw = () => 'Demo' + crypto.randomBytes(6).toString('hex');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
