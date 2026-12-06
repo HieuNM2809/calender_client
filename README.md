@@ -1,5 +1,6 @@
 # Lịch
-n**Tiếng Việt** | [English](README.en.md)
+
+**Tiếng Việt** | [English](README.en.md)
 
 Ứng dụng lịch chạy trên trình duyệt, tự host trên máy chủ của bạn. Giao diện theo kiểu lịch tuần quen thuộc, có tài khoản cho nhiều người dùng, lưu dữ liệu bằng SQLite, kết nối được với **Google Tasks** và **Notion**, có **Blog công nghệ** do AI viết mỗi sáng và trang **Khoảnh khắc** để chia sẻ ảnh với bạn bè.
 
