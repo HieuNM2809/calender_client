@@ -73,23 +73,23 @@ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
 ## Bước 4. Đưa mã nguồn lên máy
 
-Nếu mã nguồn nằm trên Git:
+Cách đơn giản nhất là clone từ GitHub:
 
 ```bash
-sudo git clone <địa chỉ repo của bạn> /opt/lich
+sudo git clone https://github.com/HieuNM2809/calender_client.git /opt/lich
 ```
 
-Nếu chưa dùng Git, chép thư mục từ máy Windows bằng `scp`. Chạy trong PowerShell trên máy bạn:
+Nếu dùng bản đã sửa trên máy bạn mà chưa đưa lên Git, hãy nén mã nguồn rồi chép lên bằng `scp`. Không chép thư mục `target/` (bản build trên Windows, rất nặng và không chạy được trên Linux) và `data/` (dữ liệu thử). Chạy trong PowerShell, tại thư mục dự án:
 
 ```powershell
-scp -i C:\duong-dan\ssh-key.key -r D:\HieuNM\calender_fake ubuntu@<PUBLIC_IP>:/tmp/lich
+git archive --format=tar.gz -o lich.tar.gz HEAD
+scp -i C:\duong-dan\ssh-key.key lich.tar.gz ubuntu@<PUBLIC_IP>:/tmp/
 ```
 
-Rồi trên máy ảo:
+Lệnh `git archive` chỉ lấy các file đã commit, nên tự bỏ qua `target/`, `data/` và `.env`. Rồi trên máy ảo:
 
 ```bash
-sudo mv /tmp/lich /opt/lich
-sudo rm -rf /opt/lich/data      # không mang dữ liệu thử trên máy bạn lên
+sudo mkdir -p /opt/lich && sudo tar -xzf /tmp/lich.tar.gz -C /opt/lich
 ```
 
 Build máy chủ và cài vào `/usr/local/bin`:
