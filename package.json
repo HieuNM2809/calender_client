@@ -1,0 +1,14 @@
+{
+  "name": "lich-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ứng dụng lịch tự host: tài khoản nhiều người dùng, SQLite, Google Tasks, Notion",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "demo:video": "node scripts/record-demo.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

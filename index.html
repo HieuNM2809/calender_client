@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch – Tuần</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles-ext.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="tb-left">
+      <button class="icon-btn" id="menuBtn" title="Trình đơn chính"><span class="mi">menu</span></button>
+      <div class="brand">
+        <div class="logo"><span id="logoDay"></span></div>
+        <span class="brand-name">Lịch</span>
+      </div>
+    </div>
+    <div class="tb-mid">
+      <button class="btn-outline" id="todayBtn" title="">Hôm nay</button>
+      <button class="icon-btn sm" id="prevBtn" title="Tuần trước"><span class="mi">chevron_left</span></button>
+      <button class="icon-btn sm" id="nextBtn" title="Tuần sau"><span class="mi">chevron_right</span></button>
+      <h1 id="title"></h1>
+    </div>
+    <div class="tb-right">
+      <div class="search" id="search">
+        <button class="icon-btn" id="searchBtn" title="Tìm kiếm"><span class="mi">search</span></button>
+        <input id="searchInput" placeholder="Tìm kiếm" autocomplete="off">
+        <button class="icon-btn sm" id="searchClose" title="Xóa"><span class="mi">close</span></button>
+      </div>
+      <button class="icon-btn" id="helpBtn" title="Hỗ trợ"><span class="mi">help</span></button>
+      <button class="icon-btn" id="settingsBtn" title="Trình đơn cài đặt"><span class="mi">settings</span></button>
+      <div class="view-wrap">
+        <button class="btn-outline view-btn" id="viewBtn"><span id="viewLabel">Tuần</span><span class="mi">arrow_drop_down</span></button>
+        <div class="menu" id="viewMenu" hidden>
+          <button data-view="day"><span>Ngày</span><kbd>D</kbd></button>
+          <button data-view="week"><span>Tuần</span><kbd>W</kbd></button>
+          <button data-view="month"><span>Tháng</span><kbd>M</kbd></button>
+          <button data-view="year"><span>Năm</span><kbd>Y</kbd></button>
+          <button data-view="schedule"><span>Lịch biểu</span><kbd>A</kbd></button>
+          <button data-view="4day"><span>4 ngày</span><kbd>X</kbd></button>
+          <div class="menu-sep"></div>
+          <button data-toggle="showWeekends"><span>Hiển thị ngày cuối tuần</span><span class="mi chk">check</span></button>
+          <button data-toggle="dimPast"><span>Làm mờ sự kiện đã qua</span><span class="mi chk">check</span></button>
+        </div>
+      </div>
+      <div class="seg">
+        <button class="on" id="segCal" title="Lịch"><span class="mi">calendar_month</span></button>
+        <button id="segTasks" title="Việc cần làm"><span class="mi">task_alt</span></button>
+      </div>
+      <button class="icon-btn" id="appsBtn" data-ctx-trigger title="Ứng dụng"><span class="mi">apps</span></button>
+      <div class="avatar" id="avatarBtn" data-ctx-trigger title="Tài khoản">H</div>
+    </div>
+  </header>
+
+  <div class="body">
+    <div class="sb-scrim" id="sbScrim"></div>
+    <aside class="sidebar" id="sidebar">
+      <button class="create-btn" id="createBtn" data-ctx-trigger><span class="mi plus">add</span><span>Tạo</span><span class="mi">arrow_drop_down</span></button>
+      <div class="mini" id="mini"></div>
+      <div class="people-wrap">
+        <div class="people"><span class="mi">group</span><input id="peopleInput" placeholder="Tìm kiếm người" autocomplete="off"></div>
+        <div class="people-sug" id="peopleSug" hidden></div>
+        <div id="personChip"></div>
+      </div>
+      <div class="cal-section">
+        <button class="cal-sec-head" id="bookingBtn"><span>Đặt lịch hẹn</span><span class="mi">add</span></button>
+      </div>
+      <div class="sb-apps" id="sbApps" hidden>
+        <button data-open="blog"><span class="mi" style="color:#e8710a">newspaper</span><span>Blog công nghệ</span></button>
+        <button data-open="moments"><span class="mi" style="color:#f538a0">photo_camera</span><span>Khoảnh khắc</span></button>
+      </div>
+      <div class="cal-section" id="calMine"></div>
+      <div class="cal-section" id="calOther"></div>
+      <div class="sb-foot">Điều khoản – Quyền riêng tư</div>
+    </aside>
+
+    <main id="main"></main>
+
+    <section class="side-panel" id="sidePanel" hidden></section>
+
+    <nav class="rail">
+      <button class="rail-btn" data-panel="notes" title="Ghi chú"><span class="mi" style="color:#f6bf26">sticky_note_2</span></button>
+      <button class="rail-btn" data-panel="tasks" title="Việc cần làm"><span class="mi" style="color:#1a73e8">check_circle</span></button>
+      <button class="rail-btn" data-panel="contacts" title="Danh bạ"><span class="mi" style="color:#1a73e8">person</span></button>
+      <button class="rail-btn" data-panel="maps" title="Bản đồ"><span class="mi" style="color:#34a853">location_on</span></button>
+      <div class="rail-sep"></div>
+      <button class="rail-btn" id="blogBtn" title="Blog công nghệ" hidden><span class="mi" style="color:#e8710a">newspaper</span></button>
+      <button class="rail-btn" id="momentsBtn" title="Khoảnh khắc" hidden><span class="mi" style="color:#f538a0">photo_camera</span></button>
+      <button class="rail-btn" id="railSettings" title="Cài đặt"><span class="mi">add</span></button>
+    </nav>
+  </div>
+</div>
+
+<div id="auth" class="auth" hidden></div>
+<div id="popover" class="pop" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="ctx" class="menu ctx" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<input type="file" id="icsFile" accept=".ics,text/calendar" hidden>
+
+<script src="app.js"></script>
+<script src="gtasks.js"></script>
+<script src="notion.js"></script>
+<script src="blog.js"></script>
+<script src="moments.js"></script>
+<script src="account.js"></script>
+</body>
+</html>

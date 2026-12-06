@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-04",
+  "title": "Điểm tin công nghệ 4/12: AWS tung chip Trainium4, Claude tìm ra đòn tấn công lượng tử lý thuyết",
+  "intro": "Đầu tháng 12, hội nghị AWS re:Invent 2026 chiếm sóng với loạt chip và hạ tầng AI mới. Anthropic gây chú ý khi công bố một thuật toán lượng tử do mô hình Claude tìm ra nhắm vào nền toán học của mã hóa hậu lượng tử, dù chưa có giá trị thực tế. Nvidia tiếp tục chịu sức ép sau vụ đưa Jensen Huang trở lại, còn nhu cầu điện cho trung tâm dữ liệu AI đẩy SpaceX tính đến nguồn pin nhiên liệu quy mô lớn. Tại Việt Nam, Ngày Internet và Tuần lễ VinFuture 2026 cùng đặt AI vào trung tâm.",
+  "highlights": [
+    "AWS công bố Trainium4, Graviton5 và mô hình mở Ergo tại re:Invent 2026.",
+    "Anthropic công bố tấn công lượng tử lý thuyết lên ML-KEM nhưng khuyến nghị vẫn tiếp tục chuyển sang mã hóa hậu lượng tử.",
+    "Nvidia cân nhắc cải tổ hội đồng quản trị và thôi phản đối các dự luật siết xuất khẩu chip.",
+    "SpaceX xin phép dùng khoảng 4,3 GW pin nhiên liệu Bloom Energy cho trung tâm dữ liệu AI ở Starbase.",
+    "Ngày Internet Việt Nam 2026 và Tuần lễ VinFuture 2026 cùng xoay quanh chủ đề AI."
+  ],
+  "generatedAt": "2026-12-04T07:58:00+07:00",
+  "items": [
+    {
+      "title": "AWS re:Invent 2026: Trainium4, Graviton5 và mô hình mở Ergo",
+      "summary": "Trong bài phát biểu chính ngày 1/12, CEO AWS Matt Garman giới thiệu loạt máy chủ EC2 thế hệ thứ chín chạy chip Graviton5 cùng hạ tầng dùng GPU Nvidia Vera Rubin. AWS cũng cập nhật chip huấn luyện AI Trainium4, dự kiến ra mắt năm 2027 với mục tiêu hiệu năng cao hơn nhiều so với Trainium3. Hãng còn công bố mô hình mở mang tên Ergo cùng các dịch vụ dành cho tác tử AI như AWS Context. Loạt công bố cho thấy AWS đang đẩy mạnh chip tự thiết kế để giảm phụ thuộc vào nhà cung cấp bên ngoài trong cuộc đua hạ tầng AI.",
+      "category": "Phần cứng",
+      "source": "eWeek",
+      "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/",
+      "publishedAt": "2026-12-01",
+      "tags": ["AWS", "Trainium", "Graviton", "đám mây"]
+    },
+    {
+      "title": "Claude tìm ra đòn tấn công lượng tử lý thuyết nhắm vào ML-KEM",
+      "summary": "Anthropic công bố các bài nghiên cứu mô tả một thuật toán lượng tử, được cho là do một mô hình Claude chưa phát hành phát hiện, tấn công vào một số bài toán lưới có cấu trúc làm nền cho chuẩn mã hóa hậu lượng tử ML-KEM và ML-DSA. Các tác giả nhấn mạnh thuật toán không khả thi với bộ tham số thực tế của các chuẩn này và cần một máy tính lượng tử cỡ lớn chưa hề tồn tại. Anthropic cũng cho biết không tìm thấy cách tấn công nhanh hơn bằng máy tính thông thường. Giới chuyên gia khuyến nghị vẫn tiếp tục chuyển đổi sang mã hóa hậu lượng tử, đồng thời ưu tiên mức tham số cao hơn khi có thể.",
+      "category": "Bảo mật",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "publishedAt": "2026-12-01",
+      "tags": ["Anthropic", "mã hóa hậu lượng tử", "ML-KEM", "lượng tử"]
+    },
+    {
+      "title": "Nvidia cân nhắc cải tổ hội đồng quản trị sau khủng hoảng Jensen Huang",
+      "summary": "Theo Semafor, Nvidia đang tính đến việc bổ sung hoặc thay thế thành viên hội đồng quản trị sau những chỉ trích về cách xử lý việc Jensen Huang từ chức rồi được khôi phục vị trí CEO ngày 23/11. Chưa có quy trình chính thức nào được khởi động, và một nguồn tin khác nói với Reuters rằng hội đồng không dự định thay đổi sâu rộng. Diễn biến này cho thấy cơn chấn động quản trị tại hãng chip AI hàng đầu thế giới vẫn chưa lắng xuống.",
+      "category": "Doanh nghiệp",
+      "source": "Quartz",
+      "url": "https://qz.com/nvidia-board-overhaul-jensen-huang-crisis-120126",
+      "publishedAt": "2026-12-01",
+      "tags": ["Nvidia", "Jensen Huang", "quản trị"]
+    },
+    {
+      "title": "Nvidia thôi phản đối các dự luật siết xuất khẩu chip sang Trung Quốc",
+      "summary": "Politico đưa tin Nvidia không còn tích cực vận động chống lại các dự luật kiểm soát xuất khẩu chip mà Quốc hội Mỹ muốn đưa vào luật quốc phòng thường niên. Các nhóm vận động hành lang cho rằng vị thế của Nvidia đã suy yếu sau vụ lùm xùm quanh CEO Jensen Huang. Nếu được thông qua, các quy định này có thể hạn chế thêm khả năng bán chip AI tiên tiến sang Trung Quốc, ảnh hưởng tới cả chuỗi cung ứng bán dẫn.",
+      "category": "Phần cứng",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/technology/6241299-nvidia-huang-reinstatement-china-chips/",
+      "tags": ["Nvidia", "xuất khẩu chip", "Trung Quốc", "chính sách"]
+    },
+    {
+      "title": "SpaceX xin phép dùng 4,3 GW pin nhiên liệu cho trung tâm dữ liệu AI",
+      "summary": "Hồ sơ xin giấy phép khí thải nộp cho cơ quan Texas, được Bloomberg phát hiện, cho thấy SpaceX đề xuất dùng khoảng 4,3 GW pin nhiên liệu oxit rắn của Bloom Energy tại Starbase. Nguồn điện này phục vụ một trung tâm dữ liệu huấn luyện AI, và hiện chưa có hợp đồng cung cấp chính thức nào được công bố. Cổ phiếu Bloom Energy tăng mạnh sau tin này. Đây là ví dụ rõ nét về việc các công ty AI tự xây nguồn điện tại chỗ thay vì chờ kết nối lưới điện.",
+      "category": "Doanh nghiệp",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/elon-musks-starbase-power-plan-174700416.html",
+      "publishedAt": "2026-12-01",
+      "tags": ["SpaceX", "Bloom Energy", "trung tâm dữ liệu", "năng lượng"]
+    },
+    {
+      "title": "Google mở rộng xác minh SMS để gỡ khóa tài khoản bị đình chỉ nhầm",
+      "summary": "Sau một vụ việc lan truyền mạnh khi tài khoản của một kỹ sư bị hệ thống tự động vô hiệu hóa, Google cho biết sẽ dần mở rộng tùy chọn xác minh bằng tin nhắn SMS từ ngày 1/12. Người dùng bị khóa tài khoản tạm thời có thể tự xác minh để khôi phục quyền truy cập thay vì chờ kháng nghị. Google chưa công bố có bao nhiêu tài khoản đủ điều kiện và lưu ý tùy chọn này không phải lúc nào cũng xuất hiện. Thay đổi giúp khôi phục nhanh hơn nhưng không ngăn hệ thống gắn cờ nhầm ngay từ đầu.",
+      "category": "Phần mềm",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "publishedAt": "2026-11-30",
+      "tags": ["Google", "tài khoản", "xác minh SMS"]
+    },
+    {
+      "title": "\"Slopaganda\" thành từ của năm 2026 theo Oxford",
+      "summary": "Nhà xuất bản Đại học Oxford chọn \"slopaganda\", ghép từ \"slop\" (nội dung AI kém chất lượng) và \"propaganda\" (tuyên truyền), làm từ của năm 2026. Từ này chỉ nội dung tuyên truyền chất lượng thấp được tạo bằng AI tạo sinh và phát tán rộng trên mạng, chủ yếu qua mạng xã hội. Oxford cho biết tần suất sử dụng từ này tăng khoảng 1.300% trong năm qua. Lựa chọn phản ánh mối lo ngày càng lớn về tác động của AI tạo sinh lên môi trường thông tin.",
+      "category": "AI",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026",
+      "publishedAt": "2026-12-01",
+      "tags": ["AI tạo sinh", "Oxford", "thông tin sai lệch"]
+    },
+    {
+      "title": "Ngày Internet Việt Nam 2026 bàn về niềm tin số trong kỷ nguyên AI",
+      "summary": "Sự kiện Ngày Internet Việt Nam 2026 diễn ra ngày 3/12 với chủ đề kiến tạo tương lai số đáng tin cậy trong kỷ nguyên AI. Các diễn giả điểm lại bước tiến của hạ tầng số quốc gia sau gần ba thập kỷ Việt Nam kết nối Internet, đặc biệt là sự phát triển của trung tâm dữ liệu phục vụ AI. Bên cạnh cơ hội, sự kiện cũng cảnh báo các rủi ro về an toàn thông tin, quyền riêng tư và lừa đảo trực tuyến ngày càng tinh vi.",
+      "category": "Việt Nam",
+      "source": "Hànộimới",
+      "url": "https://hanoimoi.vn/ngay-internet-viet-nam-2026-kien-tao-tuong-lai-so-dang-tin-cay-trong-ky-nguyen-ai-1768762.html",
+      "publishedAt": "2026-12-03",
+      "tags": ["Internet", "AI", "hạ tầng số"]
+    },
+    {
+      "title": "Khai mạc Tuần lễ VinFuture 2026 với trọng tâm kinh tế AI",
+      "summary": "Tuần lễ Khoa học công nghệ VinFuture 2026 diễn ra từ ngày 2 đến 8/12 với chuỗi hoạt động khoa học và hội thảo chuyên đề. Phiên mở màn tập trung giải mã những yếu tố đứng sau sức mạnh của nền kinh tế AI. Các chuyên gia cũng thảo luận về công nghệ năng lượng sạch và việc xây dựng hệ sinh thái đổi mới sáng tạo mở cho Việt Nam.",
+      "category": "Việt Nam",
+      "source": "VietnamPlus",
+      "url": "https://www.vietnamplus.vn/mo-man-tuan-le-vinfuture-2026-giai-ma-dieu-dung-sau-suc-manh-cua-nen-kinh-te-ai-post1151929.vnp",
+      "tags": ["VinFuture", "khoa học", "kinh tế AI"]
+    }
+  ]
+}

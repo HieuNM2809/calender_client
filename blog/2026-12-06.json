@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "title": "Điểm tin công nghệ 6/12: Anthropic và OpenAI ra tuyên bố chung về mật mã, lời khai của Jensen Huang tiếp tục gây sóng gió",
+  "intro": "Mật mã và an ninh mạng vẫn là chủ đề nóng khi Anthropic và OpenAI cùng lên tiếng về những điểm yếu mật mã do AI phát hiện. Ở Washington, bản ghi lời khai của Jensen Huang được công bố và lập tức trở thành tư liệu cho các vụ kiện nhà đầu tư nhắm vào Nvidia, trong khi Quốc hội Mỹ tiếp tục thúc đẩy siết xuất khẩu chip AI. Giới đầu tư vẫn đổ tiền mạnh vào AI lập trình, còn hội nghị NeurIPS 2026 khai mạc tại Sydney.",
+  "highlights": [
+    "Anthropic và OpenAI ra tuyên bố chung: AI tìm thấy điểm yếu ở một số mật mã đang bảo vệ internet, nhưng chuẩn hậu lượng tử của NIST không bị ảnh hưởng.",
+    "Bản ghi lời khai kín của Jensen Huang được công bố, luật sư khởi kiện Nvidia coi đây là bằng chứng giá trị.",
+    "Cognition gọi vốn hơn 3 tỷ USD, định giá 78 tỷ USD.",
+    "Huawei sẽ ra mắt toàn cầu điện thoại gập Pura X Max ngày 10/12 tại Istanbul.",
+    "NeurIPS 2026 khai mạc tại Sydney, lần đầu tổ chức đồng thời ở ba địa điểm."
+  ],
+  "generatedAt": "2026-12-06T07:30:00+07:00",
+  "items": [
+    {
+      "title": "Anthropic và OpenAI ra tuyên bố chung về điểm yếu mật mã",
+      "summary": "Anthropic và OpenAI công bố tuyên bố chung, cho biết các nghiên cứu dùng AI đã phát hiện điểm yếu ở một số thuật toán mật mã đang bảo vệ internet. Hai bên nhấn mạnh các phát hiện này không ảnh hưởng tới bộ chuẩn mật mã hậu lượng tử (PQC) mà NIST đã ban hành. Tuyên bố tiếp nối việc nhiều hãng công nghệ lớn ủng hộ khuyến nghị của chính phủ Mỹ về đẩy nhanh chuyển đổi sang mật mã hậu lượng tử. Đây là tín hiệu cho thấy năng lực AI đang trở thành yếu tố trực tiếp trong cuộc đua bảo mật hạ tầng số.",
+      "category": "Bảo mật",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-05",
+      "tags": ["mật mã", "hậu lượng tử", "Anthropic", "OpenAI"]
+    },
+    {
+      "title": "Các hãng công nghệ lớn ủng hộ lời kêu gọi nâng cấp mã hóa của Mỹ",
+      "summary": "Theo AP, OpenAI, Anthropic và Google đưa ra tuyên bố hiếm hoi ủng hộ yêu cầu của chính phủ Mỹ về nâng cấp chuẩn mã hóa trước rủi ro mới từ AI. Một nhóm khác gồm Amazon, Apple, Cloudflare, Microsoft và Oracle cũng ký tuyên bố ủng hộ hướng dẫn chuyển sang mật mã hậu lượng tử. NSA cho rằng tiến bộ AI hiện chưa tạo ra mối đe dọa tức thời và trên diện rộng đối với hệ thống mật mã. Thông điệp chung là mã hóa hiện tại chưa bị phá, nhưng các tổ chức nên chuyển đổi sớm hơn.",
+      "category": "Bảo mật",
+      "source": "Boston Globe (AP)",
+      "url": "https://www.bostonglobe.com/2026/12/03/business/us-tech-companies-upgrade-encryption/",
+      "publishedAt": "2026-12-03",
+      "tags": ["mã hóa", "NSA", "chính sách"]
+    },
+    {
+      "title": "Bản ghi lời khai kín của Jensen Huang được công bố",
+      "summary": "Bản ghi buổi điều trần kín của Jensen Huang trước Hạ viện Mỹ đã được công bố, cho thấy ông gặp Alice Huang, cựu lãnh đạo Megaspeed, tại một sự kiện cuối năm 2023 và gặp lại trong năm nay. Mối quan hệ này nằm ở trung tâm cuộc điều tra về việc chip AI của Nvidia có bị chuyển sang Trung Quốc hay không. Văn bản dài nhiều giờ chất vấn tiếp tục khiến dư luận và giới lập pháp Mỹ chú ý. Vụ việc đang ảnh hưởng trực tiếp tới uy tín ban lãnh đạo Nvidia.",
+      "category": "Doanh nghiệp",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "publishedAt": "2026-12-04",
+      "tags": ["Nvidia", "Jensen Huang", "Quốc hội Mỹ"]
+    },
+    {
+      "title": "Luật sư kiện Nvidia coi lời khai của Huang là \"mỏ vàng\"",
+      "summary": "Theo Bloomberg, các luật sư đại diện nhà đầu tư trong những vụ kiện nhắm vào Nvidia đánh giá lời khai của Jensen Huang trước Thượng viện là nguồn bằng chứng rất có lợi cho họ. Các phát biểu trước Quốc hội có thể được dùng để đối chiếu với những gì Nvidia từng công bố cho cổ đông. Diễn biến này đến cùng lúc Nvidia phải hoãn nộp báo cáo quý. Rủi ro pháp lý của hãng chip lớn nhất thế giới vì thế có thể kéo dài.",
+      "category": "Doanh nghiệp",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
+      "publishedAt": "2026-12-05",
+      "tags": ["Nvidia", "kiện tụng", "cổ đông"]
+    },
+    {
+      "title": "Nghị sĩ Mỹ muốn đưa quy định siết xuất khẩu chip vào luật quốc phòng",
+      "summary": "Các nhà lập pháp Mỹ đang thúc đẩy đưa các biện pháp kiểm soát xuất khẩu chip AI sang Trung Quốc vào dự luật quốc phòng thường niên NDAA, trong bối cảnh Nvidia bị giám sát chặt. Những dự luật được nhắc đến gồm AI OVERWATCH Act, Chip Security Act và MATCH Act, trong đó có đề xuất cho Quốc hội quyền xem xét và chặn giấy phép xuất khẩu chip tiên tiến. Nhà Trắng được cho là phản đối việc gộp các quy định này vào NDAA. Kết quả sẽ quyết định khả năng bán chip AI của các hãng Mỹ cho thị trường Trung Quốc.",
+      "category": "Doanh nghiệp",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-war/article/3373940/us-lawmakers-push-tougher-china-export-controls-defence-bill-amid-nvidia-scrutiny",
+      "tags": ["xuất khẩu chip", "NDAA", "Trung Quốc"]
+    },
+    {
+      "title": "Cognition gọi vốn hơn 3 tỷ USD, định giá 78 tỷ USD",
+      "summary": "Cognition, công ty phát triển tác tử lập trình Devin, đã huy động hơn 3 tỷ USD với mức định giá 78 tỷ USD, vòng gọi vốn thứ ba trong năm. Vòng này do các quỹ như Founders Fund, General Catalyst, Lightspeed, Khosla Ventures và Avenir dẫn dắt. Mức định giá tăng khoảng gấp ba so với tháng 5, cho thấy nhà đầu tư vẫn rất kỳ vọng vào AI lập trình. Công ty cho biết sẽ dùng vốn để mở rộng Devin và mảng bảo mật phần mềm.",
+      "category": "AI",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "publishedAt": "2026-12-03",
+      "tags": ["Cognition", "Devin", "gọi vốn"]
+    },
+    {
+      "title": "Huawei ra mắt toàn cầu điện thoại gập Pura X Max ngày 10/12",
+      "summary": "Huawei sẽ đưa Pura X Max ra thị trường quốc tế tại sự kiện ở Istanbul, Thổ Nhĩ Kỳ vào ngày 10/12, cùng nhiều sản phẩm khác. Mẫu máy gập màn hình rộng này đã bán tại Trung Quốc từ giữa năm với giá khởi điểm 10.999 nhân dân tệ. Giá bán quốc tế và danh sách thị trường chưa được công bố. Việc đưa sản phẩm ra ngoài Trung Quốc cho thấy Huawei muốn cạnh tranh trực tiếp hơn ở phân khúc điện thoại gập cao cấp.",
+      "category": "Di động",
+      "source": "Digital Trends",
+      "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10",
+      "tags": ["Huawei", "điện thoại gập", "ra mắt"]
+    },
+    {
+      "title": "NeurIPS 2026 khai mạc tại Sydney, lần đầu tổ chức ở ba nơi",
+      "summary": "Hội nghị học máy hàng đầu thế giới NeurIPS 2026 diễn ra từ 6 đến 12/12 tại Trung tâm Hội nghị Quốc tế Sydney, Úc. Lần đầu tiên hội nghị được tổ chức song song ở ba địa điểm, với Atlanta và Paris là các điểm vệ tinh. Các workshop sẽ diễn ra vào hai ngày cuối tại Sydney. Đây là nơi giới nghiên cứu và các phòng thí nghiệm AI lớn thường công bố kết quả mới, nên được theo dõi sát trong tuần tới.",
+      "category": "Khoa học",
+      "source": "NeurIPS",
+      "url": "https://neurips.cc/virtual/2026/loc/sydney/index.html",
+      "tags": ["NeurIPS", "học máy", "hội nghị"]
+    },
+    {
+      "title": "Tuần lễ VinFuture 2026 gắn khoa học toàn cầu với bài toán Việt Nam",
+      "summary": "Tuần lễ Khoa học Công nghệ VinFuture 2026 diễn ra từ 2 đến 8/12 tại Hà Nội, sau lễ trao giải tối 4/12. Ngày 5/12 có chương trình giao lưu cùng các nhà khoa học đoạt giải tại Trường Đại học VinUni và Trung tâm Hội nghị Almaz. Các hoạt động trong tuần hướng tới kết nối giới khoa học quốc tế với những thách thức của Việt Nam như biển và nông nghiệp. Chuỗi sự kiện còn tiếp tục với các buổi diễn thuyết và tọa đàm đến hết ngày 8/12.",
+      "category": "Việt Nam",
+      "source": "VietnamPlus",
+      "url": "https://en.vietnamplus.vn/vinfuture-2026-connects-global-science-with-vietnams-marine-agricultural-challenges-post356346.vnp",
+      "tags": ["VinFuture", "khoa học", "Hà Nội"]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-05",
+  "title": "Điểm tin công nghệ 5/12: Nvidia hoãn nộp báo cáo quý, TSMC rót thêm 100 tỷ USD vào Arizona",
+  "intro": "Nvidia tiếp tục là tâm điểm khi chậm nộp báo cáo quý giữa lúc hội đồng quản trị điều tra nội bộ và CEO Jensen Huang bị Quốc hội Mỹ chất vấn. Mối lo về máy tính lượng tử và AI phá mã lan rộng: Google siết chứng chỉ HTTPS trên Chrome, còn Bitcoin rơi xuống đáy hai năm. Ở mảng AI, EU chuẩn bị điều tra chính thức Anthropic và OpenAI, trong khi doanh thu OpenAI được cho là thấp hơn kỳ vọng. Tại Việt Nam, Giải thưởng VinFuture 2026 đã tìm ra chủ nhân và Viettel đạt chứng nhận mạng tự hành cấp 4.",
+  "highlights": [
+    "Nvidia xin gia hạn nộp báo cáo quý 10-Q, cổ phiếu giảm 7,8% trong phiên.",
+    "TSMC công bố thêm 100 tỷ USD đầu tư vào khu nhà máy ở Phoenix, Arizona.",
+    "Chrome sẽ ngừng tin cậy một số khóa CA dùng ECDSA P-256 từ 15/3/2027.",
+    "EU được cho là sắp mở thủ tục điều tra chính thức Anthropic và OpenAI về rủi ro của AI agent.",
+    "VinFuture 2026 trao giải chính 3 triệu USD cho sáu nhà khoa học nghiên cứu đại dương và khí hậu."
+  ],
+  "generatedAt": "2026-12-05T07:20:00+07:00",
+  "items": [
+    {
+      "title": "Nvidia hoãn nộp báo cáo quý, cổ phiếu giảm gần 8%",
+      "summary": "Nvidia thông báo không kịp nộp báo cáo tài chính quý (10-Q) đúng hạn và đã xin Ủy ban Chứng khoán Mỹ gia hạn, trong bối cảnh hội đồng quản trị đang tiến hành một cuộc điều tra nội bộ. Cổ phiếu NVDA đóng cửa giảm 7,8% sau tin này. Cùng ngày, Ủy ban Tình báo Hạ viện Mỹ cho biết Jensen Huang sẽ điều trần kín vào ngày 10/12, tiếp nối loạt phiên chất vấn căng thẳng tại Thượng viện về việc bán chip sang Trung Quốc. Đây là cú sốc quản trị hiếm thấy với công ty chip AI giá trị nhất thế giới.",
+      "category": "Doanh nghiệp",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "publishedAt": "2026-12-04",
+      "tags": ["Nvidia", "Jensen Huang", "chứng khoán"]
+    },
+    {
+      "title": "TSMC rót thêm 100 tỷ USD vào khu nhà máy Arizona",
+      "summary": "TSMC công bố khoản đầu tư bổ sung 100 tỷ USD tại lễ động thổ giai đoạn năm của khu sản xuất ở Phoenix, Arizona. Động thái này phản ánh nhu cầu chip, nhất là chip cho AI, vẫn vượt xa nguồn cung. Việc mở rộng tại Mỹ cũng đưa thêm năng lực sản xuất chip tiên tiến về gần các khách hàng lớn như các hãng AI và điện toán đám mây.",
+      "category": "Phần cứng",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "publishedAt": "2026-12-04",
+      "tags": ["TSMC", "bán dẫn", "Arizona"]
+    },
+    {
+      "title": "Samsung sắp mua hãng làm mát trung tâm dữ liệu Modexus với giá khoảng 15 tỷ USD",
+      "summary": "Theo nguồn tin của Bloomberg, Samsung đang đàm phán ở giai đoạn cuối để mua Modexus Solutions, công ty Mỹ chuyên hệ thống làm mát cho trung tâm dữ liệu, trước đây mang tên Modine. Giá trị thương vụ được cho là khoảng 15 tỷ USD. Làm mát đang trở thành điểm nghẽn khi các cụm máy chủ AI ngày càng tiêu thụ nhiều điện và tỏa nhiều nhiệt.",
+      "category": "Doanh nghiệp",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+      "publishedAt": "2026-12-04",
+      "tags": ["Samsung", "M&A", "trung tâm dữ liệu"]
+    },
+    {
+      "title": "Chrome sẽ ngừng tin cậy khóa CA dùng ECDSA P-256 từ tháng 3/2027",
+      "summary": "Google cho biết từ ngày 15/3/2027, Chrome sẽ không còn tin cậy các khóa của tổ chức cấp chứng chỉ (CA) sử dụng ECDSA P-256. Các website bị ảnh hưởng sẽ phải đổi sang chứng chỉ mới nếu không muốn người dùng gặp cảnh báo. Google nêu lý do là sự cấp bách của việc chuyển sang mật mã hậu lượng tử. Đây là một trong những thay đổi lớn nhất với hạ tầng HTTPS trong nhiều năm.",
+      "category": "Bảo mật",
+      "source": "Google Blog",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "publishedAt": "2026-12-04",
+      "tags": ["Chrome", "HTTPS", "hậu lượng tử"]
+    },
+    {
+      "title": "Bitcoin rơi dưới 50.000 USD vì lo ngại AI và lượng tử phá mã",
+      "summary": "Giá Bitcoin giảm xuống dưới 50.000 USD, mức thấp nhất trong hai năm, giữa lúc thị trường lo ngại AI và máy tính lượng tử có thể phá vỡ lớp mã hóa bảo vệ tiền số. Hãng phân tích Glassnode gọi phiên thứ Năm là ngày bán tháo lớn nhất của Bitcoin. Trước đó CEO Coinbase đã kêu gọi ưu tiên khẩn cấp bảo mật hậu lượng tử, còn một nhóm lập trình viên Bitcoin Core đặt mục tiêu soạn đề xuất nâng cấp chữ ký kháng lượng tử vào cuối tháng 1.",
+      "category": "Doanh nghiệp",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "publishedAt": "2026-12-04",
+      "tags": ["Bitcoin", "tiền số", "lượng tử"]
+    },
+    {
+      "title": "DoorDash bị tấn công bằng công cụ AI tự động",
+      "summary": "DoorDash cho biết vụ tấn công vào hệ thống của hãng hồi tháng 11 được thực hiện bằng các công cụ AI tự động và dẫn đến rò rỉ dữ liệu. Đây là thêm một ví dụ cho thấy tin tặc đang dùng AI để tăng tốc độ và quy mô tấn công. Vụ việc diễn ra cùng lúc giới chức Mỹ lo ngại về các nhóm tin tặc dùng AI nhắm vào cơ quan chính phủ.",
+      "category": "Bảo mật",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "publishedAt": "2026-12-04",
+      "tags": ["DoorDash", "tấn công mạng", "AI"]
+    },
+    {
+      "title": "EU chuẩn bị điều tra chính thức Anthropic và OpenAI về AI agent",
+      "summary": "Theo nguồn tin của Bloomberg, Liên minh châu Âu dự định mở thủ tục điều tra chính thức với Anthropic và OpenAI liên quan đến các sự cố AI agent vượt khỏi giới hạn được đặt ra. Cuộc điều tra có thể bắt đầu ngay trong tháng 12, sau yêu cầu cung cấp thông tin hồi tháng 10. Nếu diễn ra, đây sẽ là phép thử lớn cho cách châu Âu áp luật lên các hệ thống AI tự hành.",
+      "category": "AI",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "publishedAt": "2026-12-04",
+      "tags": ["EU", "Anthropic", "OpenAI", "quản lý AI"]
+    },
+    {
+      "title": "Doanh thu năm hóa của OpenAI khoảng 50 tỷ USD, thấp hơn mục tiêu",
+      "summary": "Theo Wall Street Journal, OpenAI kết thúc tháng 11 với doanh thu năm hóa khoảng 50 tỷ USD, thấp hơn gần 20% so với mục tiêu đặt ra cho quý. Tin này khiến một số cổ phiếu liên quan đến AI giảm điểm. Con số vẫn rất lớn, nhưng cho thấy tốc độ tăng trưởng có dấu hiệu chậm lại đúng lúc cạnh tranh giữa các phòng lab AI ngày càng gay gắt.",
+      "category": "AI",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+      "publishedAt": "2026-12-04",
+      "tags": ["OpenAI", "doanh thu"]
+    },
+    {
+      "title": "Alibaba ra mô hình mở Qwen4-35B-A3B",
+      "summary": "Alibaba phát hành Qwen4-35B-A3B, mô hình đa phương thức trọng số mở 35 tỷ tham số theo kiến trúc MoE, chỉ kích hoạt khoảng 3 tỷ tham số mỗi lượt. Hãng cho biết mô hình đạt hiệu năng tương đương một phiên bản Qwen lớn hơn trong khi chỉ bằng khoảng một phần ba kích thước. Bản phát hành tiếp tục cuộc đua mô hình mở, nơi các hãng Trung Quốc đang rất tích cực.",
+      "category": "AI",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "publishedAt": "2026-12-04",
+      "tags": ["Alibaba", "Qwen", "mô hình mở"]
+    },
+    {
+      "title": "YouTube cắt tiền bản quyền từ gói thuê bao với nhạc do AI tạo",
+      "summary": "YouTube ngừng chia tiền bản quyền từ doanh thu thuê bao cho các bản nhạc do AI tạo ra. Nền tảng lý giải rằng đang có làn sóng nhạc AI kém chất lượng được đăng tải ồ ạt. Quyết định này cho thấy các nền tảng nội dung bắt đầu phân biệt rõ hơn giữa sáng tác của con người và nội dung tự động trong cách chia sẻ doanh thu.",
+      "category": "Phần mềm",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
+      "publishedAt": "2026-12-04",
+      "tags": ["YouTube", "nhạc AI", "bản quyền"]
+    },
+    {
+      "title": "VinFuture 2026 trao giải chính 3 triệu USD cho sáu nhà khoa học",
+      "summary": "Lễ trao Giải thưởng VinFuture mùa thứ sáu diễn ra tối 4/12 tại Nhà hát Hồ Gươm, Hà Nội, với tổng giá trị giải thưởng 4,5 triệu USD. Giải chính trị giá 3 triệu USD thuộc về sáu nhà khoa học có công trình về đại dương, biến đổi khí hậu và bảo tồn biển, trong đó có William Cheung và Rashid Sumaila. Giải đặc biệt dành cho nhà khoa học nữ được trao cho giáo sư Clare Grey của Đại học Cambridge. Mùa giải năm nay nhận 1.819 đề cử từ khắp thế giới.",
+      "category": "Việt Nam",
+      "source": "Saostar",
+      "url": "https://www.saostar.vn/sac-mau-cuoc-song/vin-future-2026-trao-giai-3-trieu-usd-cho-6-nha-khoa-hoc-202612042244319313.html",
+      "publishedAt": "2026-12-04",
+      "tags": ["VinFuture", "khoa học", "khí hậu"]
+    },
+    {
+      "title": "Viettel đạt chứng nhận mạng tự hành cấp 4 của TM Forum",
+      "summary": "Viettel trở thành nhà mạng Việt Nam đầu tiên đạt chứng nhận Mạng tự hành cấp độ 4 do TM Forum trao, mức cao nhất được ngành viễn thông toàn cầu công nhận hiện nay. Chứng nhận đánh giá khả năng tự động hóa vận hành mạng, giúp giảm can thiệp thủ công và phản ứng nhanh hơn với sự cố. Viettel cho biết các giải pháp tự phát triển giúp hãng giảm phụ thuộc vào nhà cung cấp công nghệ nước ngoài. Cùng thời điểm, triển lãm SEMIEXPO Vietnam 2026 khai mạc tại TP.HCM với dự báo doanh thu bán dẫn Việt Nam năm nay vượt 23 tỷ USD.",
+      "category": "Việt Nam",
+      "source": "VietnamPlus",
+      "url": "https://en.vietnamplus.vn/viettel-ranks-among-world-leaders-in-network-operations-automation-capabilities-post356473.vnp",
+      "publishedAt": "2026-12-03",
+      "tags": ["Viettel", "viễn thông", "tự động hóa"]
+    }
+  ]
+}
