@@ -42,8 +42,8 @@ Script chạy một server riêng với dữ liệu tạm, không đụng tới 
 Cần **Node.js 22.5 trở lên** (kiểm tra bằng `node -v`) và Git. Không cần cài thêm thư viện nào.
 
 ```powershell
-git clone https://github.com/<tài-khoản>/<tên-repo>.git
-cd <tên-repo>
+git clone https://github.com/HieuNM2809/calender_client.git
+cd calender_client
 npm start
 ```
 
